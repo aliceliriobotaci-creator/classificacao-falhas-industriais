@@ -1,5 +1,7 @@
 import numpy as np
 import pandas as pd
+from sklearn.model_selection import StratifiedKFold
+from sklearn.pipeline import Pipeline
 from sklearn.compose import ColumnTransformer
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
@@ -19,6 +21,7 @@ DERIVADAS = [
     "Esforço [min·Nm]",
 ]
 
+VALIDACAO = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
 
 def ler_dados(caminho="../data/ai4i2020.csv"):
     return pd.read_csv(caminho)
@@ -42,4 +45,10 @@ def criar_preprocessador(numericas):
     return ColumnTransformer([
         ("categoricas", OneHotEncoder(handle_unknown="ignore"), CATEGORICAS),
         ("numericas", StandardScaler(), numericas),
+    ])
+
+def criar_pipeline(modelo, numericas):
+    return Pipeline([
+        ("preprocessador", criar_preprocessador(numericas)),
+        ("modelo", modelo),
     ])
