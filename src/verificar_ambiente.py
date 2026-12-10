@@ -1,6 +1,6 @@
 import importlib
 
-for nome in ["pandas", "numpy", "matplotlib", "seaborn", "sklearn", "ucimlrepo"]:
+for nome in ["pandas", "numpy", "matplotlib", "seaborn", "sklearn"]:
     try:
         modulo = importlib.import_module(nome)
         print("[OK]  ", nome)
