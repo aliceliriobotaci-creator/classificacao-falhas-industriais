@@ -2,9 +2,9 @@
 
 [English version](README.en.md)
 
-Projeto de Ciência de Dados aplicado à Engenharia Mecânica: classificação de condições operacionais associadas à ocorrência de falhas em máquinas, usando a base **AI4I 2020 Predictive Maintenance Dataset** (UCI Machine Learning Repository).
+Classificação de condições operacionais associadas à ocorrência de falhas em máquinas, usando a base **AI4I 2020 Predictive Maintenance Dataset** (UCI Machine Learning Repository).
 
-**Importante:** a base é **sintética**, criada para simular condições industriais. Os resultados não representam medições reais de uma fábrica. O modelo **classifica** condições de operação; não prevê falhas com antecedência.
+**Importante:** a base é **sintética**, criada para simular condições industriais. Os resultados não representam medições reais de uma fábrica.
 
 ## Contexto
 Em manutenção industrial, uma falha não detectada pode causar parada não planejada e dano ao equipamento, enquanto um alarme falso gera uma inspeção desnecessária. O desafio é detectar o máximo de falhas mantendo os alarmes falsos sob controle, num cenário em que as falhas são raras (3,39% das condições).
@@ -18,8 +18,8 @@ Em manutenção industrial, uma falha não detectada pode causar parada não pla
 - **Fonte:** [AI4I 2020 Predictive Maintenance Dataset (UCI)](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset)
 - **Tamanho:** 10.000 condições, 14 colunas, sem valores ausentes nem duplicados.
 - **Variáveis explicativas:** tipo de produto (L, M, H), temperatura do ar [K], temperatura do processo [K], rotação [rpm], torque [N·m] e desgaste da ferramenta [min].
-- **Variáveis derivadas (física):** diferença de temperatura [K], potência [W] e esforço = desgaste × torque [min·N·m].
-- **Alvo:** `Machine failure` (339 falhas, 3,39%).
+- **Variáveis derivadas:** diferença de temperatura [K], potência [W] e esforço = desgaste × torque [min·N·m].
+- **Foco** `Machine failure` (339 falhas, 3,39%).
 - **Excluídas do modelo:** `UDI` e `Product ID` (identificadores) e TWF, HDF, PWF, OSF e RNF (modos de falha que compõem o alvo e causariam vazamento de dados).
 
 ![Distribuição das classes](figuras/distribuicao_classes.png)
