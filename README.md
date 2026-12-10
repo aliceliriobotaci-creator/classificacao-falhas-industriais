@@ -4,7 +4,7 @@
 
 Projeto de Ciência de Dados aplicado à Engenharia Mecânica: classificação de condições operacionais associadas à ocorrência de falhas em máquinas, usando a base **AI4I 2020 Predictive Maintenance Dataset** (UCI Machine Learning Repository).
 
-> **Importante:** a base é **sintética**, criada para simular condições industriais. Os resultados não representam medições reais de uma fábrica. O modelo **classifica** condições de operação; não prevê falhas com antecedência.
+**Importante:** a base é **sintética**, criada para simular condições industriais. Os resultados não representam medições reais de uma fábrica. O modelo **classifica** condições de operação; não prevê falhas com antecedência.
 
 ## Contexto
 Em manutenção industrial, uma falha não detectada pode causar parada não planejada e dano ao equipamento, enquanto um alarme falso gera uma inspeção desnecessária. O desafio é detectar o máximo de falhas mantendo os alarmes falsos sob controle, num cenário em que as falhas são raras (3,39% das condições).
